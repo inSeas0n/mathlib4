@@ -5,8 +5,8 @@ Authors: Jordan D. Endres
 -/
 module
 
-public import Mathlib.Order.CompleteLattice.DirectedSupClosed
 public import Mathlib.Algebra.Group.Subsemigroup.Defs
+public import Mathlib.Order.CompleteLattice.DirectedSupClosed
 
 /-!
 # Commutativity of Directed Suprema for `SetLike.DirectedSupClosed`

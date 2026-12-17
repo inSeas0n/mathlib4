@@ -5,8 +5,8 @@ Authors: Jordan D. Endres
 -/
 module
 
-public import Mathlib.Order.CompleteLattice.DirectedSupClosed
 public import Mathlib.Data.Finset.Lattice.Fold
+public import Mathlib.Order.CompleteLattice.DirectedSupClosed
 
 import Mathlib.Order.CompleteLattice.Finset
 

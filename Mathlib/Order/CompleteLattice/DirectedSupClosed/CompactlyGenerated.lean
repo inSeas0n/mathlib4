@@ -5,8 +5,8 @@ Authors: Jordan D. Endres
 -/
 module
 
-public import Mathlib.Order.CompleteLattice.DirectedSupClosed.Finset
 public import Mathlib.Order.CompactlyGenerated.Basic
+public import Mathlib.Order.CompleteLattice.DirectedSupClosed.Finset
 public import Mathlib.Order.GaloisConnection.Defs
 
 import Mathlib.Order.GaloisConnection.Basic
